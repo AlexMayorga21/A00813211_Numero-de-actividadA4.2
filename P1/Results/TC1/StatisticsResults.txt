@@ -1,0 +1,6 @@
+median: 239.5
+mean: 242.32
+mode: 170.0
+variance: 21099.917599999993
+standard_deviation: 145.25810683056554
+elapsed_time: 0.0012922286987304688
